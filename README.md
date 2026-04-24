@@ -1,10 +1,6 @@
 # 🤖 Agentic Voice Assistant — LLM + Voice + File System + Memory
 
-Show Image
-Show Image
-Show Image
-Show Image
-Show Image
+![AI Voice Assistant Banner](assets/banner.png)
 
 ## 🧠 What is this?
 A fully local, voice-enabled AI Agent that you can talk to using your microphone. It listens to your voice, understands your intent, responds back on your speaker, and can even create files and execute terminal commands on your machine — all powered by a local LLM with persistent memory across conversations.
@@ -115,7 +111,7 @@ agentic-voice-assistant/
 ## 👨‍💻 Author
 **Prem Kumar Singh**
 * 📧 priyanshusingh1307@gmail.com
-* 🔗 [LinkedIn](#)
-* 🐙 [GitHub](#)
+* 🔗 [LinkedIn](https://www.linkedin.com/in/prem-kumar-singh1)
+* 🐙 [GitHub](https://github.com/prempg)
 
 ⭐ If you found this useful, please star this repo!
