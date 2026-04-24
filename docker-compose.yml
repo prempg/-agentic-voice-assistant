@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  mongodb:
+    image: mongo
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: admin
+    volumes:
+      - mongodb_data:/data/db
+
+  app:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      - MONGO_URL=mongodb://admin:admin@mongodb:27017
+    depends_on:
+      - mongodb
+
+volumes:
+  mongodb_data:
